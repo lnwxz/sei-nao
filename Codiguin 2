@@ -1,0 +1,62 @@
+
+algoritmo "Atividade_Pratica_1"
+
+var
+   vet_par: vetor[1..50] de inteiro
+   i, soma, menor, maior: inteiro
+   media: real
+
+inicio
+
+   // a) Preencher o vetor com os numeros pares de 1 a 100
+   para i de 1 ate 100 faca
+      escreva(i, " ")
+      
+      se (i mod 2 = 0) entao
+         vet_par[i div 2] <- i
+      fimse
+   fimpara
+
+   // b) Imprimir do maior para o menor
+   escreval("")
+   escreval("Numeros pares em ordem decrescente:")
+
+   para i de 50 ate 1 passo -1 faca
+      escreva(vet_par[i], " ")
+   fimpara
+
+   // c) Calcular e imprimir a media
+   soma <- 0
+
+   para i de 1 ate 50 faca
+      soma <- soma + vet_par[i]
+   fimpara
+
+   media <- soma / 50
+
+   escreval("")
+   escreval("Media dos valores: ", media)
+
+   // d) Imprimir o menor numero
+   menor <- vet_par[1]
+
+   para i de 2 ate 50 faca
+      se (vet_par[i] < menor) entao
+         menor <- vet_par[i]
+      fimse
+   fimpara
+
+   escreval("Menor numero: ", menor)
+
+   // e) Imprimir o maior numero
+   maior <- vet_par[1]
+
+   para i de 2 ate 50 faca
+      se (vet_par[i] > maior) entao
+         maior <- vet_par[i]
+      fimse
+   fimpara
+
+   escreval("Maior numero: ", maior)
+
+fimalgoritmo
